@@ -139,17 +139,20 @@ summary {
 }
 
 #publications a:link {color: #0c68c9;}
+#publications a:visited {color: #9543CC;}
 
 /*#about a:link {color: #0c68c9; font-weight:bold;}*/
 #about a:link {color: #0c68c9;}
+#about a:visited {color: #9543CC;}
 
 #awards a:link {color: #0c68c9;}
-
+#awards a:visited {color: #9543CC;}
 
 #misc a:link {color: #0c68c9;}
+#misc a:visited {color: #9543CC;}
 
 #patents a:link {color: #0c68c9;}
-a:visited {color: #9543CC;}
+#patents a:visited {color: #9543CC;}
 
 #elsewhere ul{
     font-family:'Helvetica', 'Arial', 'Sans-Serif';
