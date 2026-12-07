@@ -145,9 +145,11 @@ summary {
 
 #awards a:link {color: #0c68c9;}
 
+
 #misc a:link {color: #0c68c9;}
 
 #patents a:link {color: #0c68c9;}
+a:visited {color: #9543CC;}
 
 #elsewhere ul{
     font-family:'Helvetica', 'Arial', 'Sans-Serif';
@@ -169,9 +171,7 @@ a:hover {
     text-decoration: underline;
 }
 
-a:visited {
-    color: #9543CC;
-}
+
 
 .section {
   border-bottom: 1px solid #999;
